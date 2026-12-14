@@ -20,19 +20,19 @@ require (
 	github.com/knadh/koanf/providers/rawbytes v1.0.1
 	github.com/knadh/koanf/v2 v2.4.1
 	github.com/lib/pq v1.12.3
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/oh-tarnished/opensearch-go-sdk v0.1.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/shokki-engineering/freebusy-go v0.0.0-00010101000000-000000000000
 	github.com/the-protobuf-project/cache v0.3.2
 	github.com/the-protobuf-project/mcp v1.7.7
-	github.com/the-protobuf-project/runtime-go/agents v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/runtime-go/cache v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/runtime-go/events v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/runtime-go/grpc v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/runtime-go/network v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/runtime-go/observability v0.0.0-20261029160324-bb3b424dbd45
-	github.com/the-protobuf-project/runtime-go/telemetry v0.0.0-20261110120118-5b2f32ef30d1
+	github.com/the-protobuf-project/runtime-go/agents v0.1.0
+	github.com/the-protobuf-project/runtime-go/cache v0.1.0
+	github.com/the-protobuf-project/runtime-go/events v0.1.0
+	github.com/the-protobuf-project/runtime-go/grpc v0.1.1
+	github.com/the-protobuf-project/runtime-go/network v0.1.0
+	github.com/the-protobuf-project/runtime-go/observability v0.0.0-20261118052056-98385b147b4d
+	github.com/the-protobuf-project/runtime-go/telemetry v0.0.0-20261118052056-98385b147b4d
 	github.com/the-protobuf-project/service v0.2.3
 	github.com/the-protobuf-project/store v1.6.10
 	github.com/the-protobuf-project/telemetry/telemetry-go v1.4.0
@@ -46,20 +46,20 @@ require (
 	google.golang.org/genproto v0.0.0-20261019180522-ce908d29299b
 	google.golang.org/genproto/googleapis/api v0.0.0-20261110000943-09e21b237f2c
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261110000943-09e21b237f2c
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/gorm v1.31.2
 )
 
 require (
-	buf.build/go/protovalidate v1.4.0 // indirect
-	cel.dev/cel-go v0.32.0 // indirect
+	buf.build/go/protovalidate v1.4.1 // indirect
+	cel.dev/cel-go v0.33.2 // indirect
 	cel.dev/expr v0.25.3 // indirect
 	cloud.google.com/go/auth v0.24.1-0.20261001053825-dbc26066f70a // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.3.0 // indirect
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
-	github.com/a2aproject/a2a-go/v2 v2.7.0 // indirect
+	github.com/a2aproject/a2a-go/v2 v2.9.0 // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
 	github.com/apapsch/go-jsonmerge/v2 v2.0.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
@@ -126,14 +126,14 @@ require (
 	github.com/prometheus/otlptranslator v1.0.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
-	github.com/quic-go/quic-go v0.64.1 // indirect
-	github.com/redis/go-redis/v9 v9.23.0 // indirect
+	github.com/quic-go/quic-go v0.66.0 // indirect
+	github.com/redis/go-redis/v9 v9.24.1 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/the-protobuf-project/resourcename v0.0.0-20260616190751-3e187a5d3da5 // indirect
-	github.com/the-protobuf-project/runtime-go/ulid v0.0.0-20261029160324-bb3b424dbd45 // indirect
+	github.com/the-protobuf-project/runtime-go/ulid v0.0.0-20261118052056-98385b147b4d // indirect
 	github.com/xo/terminfo v1.3.1 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
